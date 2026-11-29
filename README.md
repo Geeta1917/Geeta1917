@@ -58,15 +58,7 @@ I'm currently pursuing my Bachelor's degree in **Computer Science and Engineerin
 
 ---
 
-### 📊 GitHub Stats
 
-![Geeta's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Geeta1917&show_icons=true&theme=tokyonight&hide_border=true)
-
-### 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Geeta1917&layout=compact&theme=tokyonight&hide_border=true)
-
----
 
 ### ✨ Thank You for Visiting!
 
